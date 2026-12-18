@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c3c2e">
+  <title>Amigo da Onça</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="Amigo da Onça, início">
+        <span class="brand-mark" aria-hidden="true">✦</span> Amigo da Onça
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="./?pagina=como-funciona">Como funciona</a>
+        <a class="nav-join" href="./?pagina=entrar">Entrar com código</a>
+      </nav>
+    </div>
+  </header>
+  <main id="app"></main>
+  <footer class="site-footer"><strong>Amigo da Onça</strong><span>Feito para reunir a turma.</span></footer>
+  <template id="home-template">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">Sorteio entre amigos</p>
+        <h1>Uma amizade.<br>Um sorteio.<br><span>Nenhuma confiança.</span></h1>
+        <p class="intro">Reúna a família, crie uma sala e organize o amigo secreto em poucos passos.</p>
+        <div class="actions">
+          <a class="button primary" href="./?pagina=criar">＋ Criar jogo <span aria-hidden="true">→</span></a>
+          <a class="button secondary" href="./?pagina=entrar">Entrar com código</a>
+        </div>
+        <a class="how-link" href="./?pagina=como-funciona">Veja como funciona <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="art-panel">
+        <div class="art-label">O jogo da onça</div>
+        <svg class="jaguar-art" viewBox="0 0 560 490" role="img" aria-label="Ilustração de uma onça dourada com um presente">
+    <defs>
+      <pattern id="engraving" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+        <path d="M0 0V5" stroke="#26382a" stroke-width="1" opacity=".32"/>
+      </pattern>
+      <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r="1" fill="#a5ba8e" opacity=".28"/>
+      </pattern>
+      <g id="rosette">
+        <path d="M-8-3 -5-8 1-9 5-6 8-4 8 2 5 7 0 8 -5 5 -8 1z" fill="#21382b"/>
+        <path d="m-4-2 3-3 4 1 2 4-3 4-4-1-2-3z" fill="#d69b40"/>
+      </g>
+      <g id="leaf" fill="none" stroke="#7c9874" stroke-width="1.6">
+        <path d="M0 0Q-13-40 6-92 24-44 0 0Z M0 0 6-92 M2-23l-10-15m11 3 12-17M4-48l-8-16m9 5 8-15"/>
+      </g>
+    </defs>
+    <rect width="560" height="490" fill="#1c3c2e"/>
+    <rect width="560" height="490" fill="url(#dots)"/>
+    <g fill="none" stroke="#648464" opacity=".55">
+      <circle cx="280" cy="222" r="174" stroke-width="1"/>
+      <circle cx="280" cy="222" r="164" stroke-width="1"/>
+      <circle cx="280" cy="222" r="151" stroke-width="1" stroke-dasharray="2 6"/>
+      <path d="M280 29v15M280 398v14M86 222h15m358 0h15M142 85l11 11m254 253 11 11M142 359l11-11M407 96l11-11"/>
+    </g>
+    <g opacity=".8">
+      <use href="#leaf" transform="translate(94 363) rotate(-50) scale(1.3)"/>
+      <use href="#leaf" transform="translate(96 363) rotate(-18) scale(1.1)"/>
+      <use href="#leaf" transform="translate(99 367) rotate(19) scale(.85)"/>
+      <use href="#leaf" transform="translate(463 363) rotate(47) scale(1.3)"/>
+      <use href="#leaf" transform="translate(462 364) rotate(15) scale(1.1)"/>
+      <use href="#leaf" transform="translate(459 369) rotate(-20) scale(.85)"/>
+    </g>
+    <g fill="#eac16c" stroke="#26392a" stroke-width="4" stroke-linejoin="round">
+      <path d="M170 145 150 83q-3-20 17-17l55 31 58-10 58 10 55-31q20-3 17 17l-20 62 17 53-14 62-36 51-77 41-77-41-36-51-14-62z"/>
+      <path d="m163 82 16 50 31-28zM397 82l-16 50-31-28z" fill="#a96b31"/>
+      <path d="m176 96 10 25 15-14zM384 96l-10 25-15-14z" fill="#26392a" stroke="none"/>
+      <path d="M170 145 150 83q-3-20 17-17l55 31 58-10 58 10 55-31q20-3 17 17l-20 62 17 53-14 62-36 51-77 41-77-41-36-51-14-62z" fill="url(#engraving)" stroke="none"/>
+      <path d="m170 174 36-36 41 11 33 35 33-35 41-11 36 36-18 58-41 15-51-35-51 35-41-15z" fill="#d59a42"/>
+      <path d="m180 173 36 2 35 24-30 7-24-10zM380 173l-36 2-35 24 30 7 24-10z" fill="#26392a"/>
+      <path d="m195 182 29 5 18 11-23 1-15-7zM365 182l-29 5-18 11 23 1 15-7z" fill="#f6d885" stroke="none"/>
+      <path d="m220 186 3 13 4-9m110-4-3 13-4-9" fill="#26392a" stroke-width="2"/>
+      <path d="m246 217 34-23 34 23 27 31-12 34-49 31-49-31-12-34z" fill="#f3cf87"/>
+      <path d="m258 230 22-10 22 10-8 13-14 8-14-8z" fill="#26392a"/>
+      <path d="M280 250v14m0 0q-15 15-30 4m30-4q15 15 30 4" fill="none" stroke-width="3"/>
+      <path d="m250 289 30 15 30-15-30 35z" fill="#d59a42"/>
+    </g>
+    <g>
+      <use href="#rosette" transform="translate(217 126) scale(1)"/><use href="#rosette" transform="translate(241 111) scale(0.8)"/><use href="#rosette" transform="translate(264 123) scale(0.8)"/><use href="#rosette" transform="translate(296 123) scale(0.8)"/><use href="#rosette" transform="translate(319 111) scale(0.8)"/><use href="#rosette" transform="translate(343 126) scale(1)"/><use href="#rosette" transform="translate(190 147) scale(0.7)"/><use href="#rosette" transform="translate(370 147) scale(0.7)"/><use href="#rosette" transform="translate(179 214) scale(0.9)"/><use href="#rosette" transform="translate(193 239) scale(0.85)"/><use href="#rosette" transform="translate(205 264) scale(0.75)"/><use href="#rosette" transform="translate(222 289) scale(0.65)"/><use href="#rosette" transform="translate(381 214) scale(0.9)"/><use href="#rosette" transform="translate(367 239) scale(0.85)"/><use href="#rosette" transform="translate(355 264) scale(0.75)"/><use href="#rosette" transform="translate(338 289) scale(0.65)"/><use href="#rosette" transform="translate(249 151) scale(0.7)"/><use href="#rosette" transform="translate(311 151) scale(0.7)"/>
+    </g>
+    <g fill="#26392a">
+      <circle cx="244" cy="247" r="2.3"/><circle cx="234" cy="254" r="2.3"/><circle cx="248" cy="259" r="2.3"/><circle cx="316" cy="247" r="2.3"/><circle cx="326" cy="254" r="2.3"/><circle cx="312" cy="259" r="2.3"/>
+    </g>
+    <g stroke="#26392a" stroke-width="3" stroke-linejoin="round">
+      <path d="m198 337 82 26 84-26v76l-84 30-82-30z" fill="#b87831"/>
+      <path d="m280 363 84-26v76l-84 30z" fill="#d89d43"/>
+      <path d="m193 325 87-28 89 28-89 30z" fill="#f2cb77"/>
+      <path d="m193 325 87 30 89-30v17l-89 31-87-30z" fill="#e6b65e"/>
+      <path d="m232 310 19-6 91 32-19 7zM264 367l16 6v70l-16-6z" fill="#31523b"/>
+      <path d="m280 300-22-20q-19-13-24 0-3 14 46 26m0-6 22-20q19-13 24 0 3 14-46 26" fill="#476747"/>
+    </g>
+    <g stroke="#e6c57c" stroke-width="2" opacity=".8">
+      <path d="M54 54h16m-8-8v16m432-8h16m-8-8v16M58 417h12m-6-6v12m426-6h12m-6-6v12"/>
+    </g>
+  </svg>
+        <div class="art-caption">Uma surpresa para cada amigo</div>
+      </div>
+    </section>
+    <section class="how-section">
+      <h2>Como funciona</h2>
+      <div class="steps">
+        <article><b>01</b><h3>Monte a turma</h3><p>Crie uma sala e adicione os nomes de quem vai participar.</p></article>
+        <article><b>02</b><h3>Compartilhe a sala</h3><p>Envie o link ou o código para os participantes.</p></article>
+        <article><b>03</b><h3>Sortear e finalizar</h3><p>Cada pessoa escolhe seu nome, vê o sorteado e finaliza.</p></article>
+      </div>
+    </section>
+  </template>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

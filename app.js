@@ -229,9 +229,30 @@ async function draw() {
     view = "result";
     selected = null;
     panel("Seu sorteio", "Guarde o nome antes de finalizar.", `
-      <div class="surprise"><span>Você sorteou</span><strong>${escapeHtml(target)}</strong></div>
-      <div class="stack"><button class="button primary" id="finish">Finalizar e sair</button></div>`);
-    app.querySelector("#finish").onclick = async () => {
+      <div class="surprise"><span>Você sorteou</span><strong tabindex="-1" id="drawn-name">${escapeHtml(target)}</strong></div>
+      <div class="stack">
+        <button class="button primary" id="finish">Finalizar e sair</button>
+        <section class="finish-confirm" hidden aria-labelledby="finish-question">
+          <h2 id="finish-question" tabindex="-1">Você conseguiu ler o nome?</h2>
+          <div class="actions">
+            <button class="button primary" id="confirm-finish">Sim</button>
+            <button class="button secondary" id="keep-reading">Não</button>
+          </div>
+        </section>
+      </div>`);
+    const finish = app.querySelector("#finish");
+    const confirmation = app.querySelector(".finish-confirm");
+    finish.onclick = () => {
+      finish.hidden = true;
+      confirmation.hidden = false;
+      app.querySelector("#finish-question").focus();
+    };
+    app.querySelector("#keep-reading").onclick = () => {
+      confirmation.hidden = true;
+      finish.hidden = false;
+      app.querySelector("#drawn-name").focus();
+    };
+    app.querySelector("#confirm-finish").onclick = async () => {
       renderRoom();
       await refreshRoom();
     };

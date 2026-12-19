@@ -85,6 +85,10 @@ legend { margin-bottom: 8px; }
 .participated { color: #31523b; font-size: 14px; font-weight: 750; }
 .surprise { display: grid; gap: 8px; text-align: center; padding: 26px 16px; margin-top: 22px; border-radius: 14px; background: #f8d995; color: var(--forest); overflow-wrap: anywhere; }
 .surprise strong { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; }
+[hidden] { display: none !important; }
+.finish-confirm { padding: 18px; border: 1px solid var(--line); border-radius: 12px; }
+.finish-confirm h2 { font-size: 22px; }
+.finish-confirm .actions { margin-top: 14px; }
 @media (max-width: 760px) {
   .header-inner, .hero, .how-section, .site-footer { width: calc(100% - 36px); }
   .header-inner { min-height: 68px; }
